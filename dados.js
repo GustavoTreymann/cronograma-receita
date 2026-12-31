@@ -4,5 +4,5 @@ const DADOS = {
   vendedor: "Luiz Gustavo Jacobuce Treymann",
   suporte: "divinyg@gmail.com",
   checkout: "https://pay.hotmart.com/O109320946W",
-  pixel: ""
+  pixel: "1169751869101721"
 };
