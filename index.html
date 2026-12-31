@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cronograma Receita Federal 2027: o que estudar em cada dia</title>
+<meta property="og:title" content="O que estudar em cada dia até a prova da Receita">
+<meta property="og:description" content="Cronograma dia a dia para Analista-Tributário. Material independente.">
+<meta property="og:image" content="https://gustavotreymann.github.io/cronograma-receita/semana1-perto.png">
+<meta name="description" content="Plano dia a dia para Analista-Tributário da Receita Federal, com 120 temas do edital e 3 revisões marcadas para cada um. R$ 19,90.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<script src="dados.js"></script>
+<style>
+:root{--azul:#12304a;--tinta:#1b2a36;--cinza:#55646f;--marca:#ffd84a;--verde:#1e6b52;--folha:#fff;--mesa:#e6edf1;--linha:#c9d5dc}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 1.0625rem/1.6 Archivo,Arial,sans-serif;color:var(--tinta);background:var(--folha)}
+.dentro{width:min(100% - 2.5rem,68rem);margin-inline:auto}
+h1,h2{color:var(--azul);font-stretch:80%;font-weight:800;line-height:1.05;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(2.5rem,8.5vw,4.5rem)}
+h2{font-size:clamp(1.9rem,5vw,2.9rem);margin-bottom:1rem}
+h3{font-size:1.125rem;font-weight:700;color:var(--azul)}
+p{max-width:62ch}
+a{color:var(--azul)}
+:focus-visible{outline:3px solid var(--verde);outline-offset:3px}
+.faixa{padding-block:clamp(3.5rem,9vw,6.5rem)}
+.botao{display:inline-block;background:var(--marca);color:var(--azul);font-weight:700;font-size:1.125rem;text-decoration:none;padding:.95rem 1.6rem;border-radius:4px}
+.botao:hover{background:#ffe27a}
+.topo{background:var(--mesa);padding-block:clamp(2.5rem,7vw,5rem)}
+.topo .dentro{display:grid;gap:2.5rem}
+.topo p{margin-block:1.25rem 1.75rem;font-size:1.1875rem}
+.topo small,.nota{display:block;margin-top:.9rem;font-size:.9375rem;color:var(--cinza)}
+.plano{background:var(--folha);border-top:10px solid var(--azul);padding:1.25rem;box-shadow:0 1px 0 var(--linha),6px 6px 0 #cbd8df}
+.plano header{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-bottom:.9rem}
+.toque{margin:0 0 .9rem!important;font-size:.9375rem!important;color:var(--cinza)}
+.dias{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-bottom:1.1rem}
+.dias button{font:600 .875rem/1.2 Archivo,Arial,sans-serif;color:var(--azul);background:var(--mesa);border:0;padding:.7rem 0;cursor:pointer;border-radius:3px}
+.dias button[aria-pressed=true]{background:var(--azul);color:#fff}
+.tarefas{list-style:none;padding:0;min-height:13.5rem}
+.tarefas label{display:grid;grid-template-columns:1.35rem 3.1rem 1fr;gap:.6rem;padding:.65rem 0;border-bottom:1px solid var(--linha);cursor:pointer;line-height:1.4}
+.tarefas input{width:1.2rem;height:1.2rem;accent-color:var(--verde);margin-top:.1rem}
+.tarefas b{color:var(--verde)}
+.tarefas input:checked~span{text-decoration:line-through;color:var(--cinza)}
+.rev{background:#fff6cf;padding:.7rem .9rem;margin-top:.9rem;font-size:1rem;max-width:none}
+.acoes{display:flex;flex-wrap:wrap;gap:1rem 1.5rem;align-items:center}
+.segundo{font-weight:700;text-underline-offset:.25em;text-decoration-thickness:2px;padding-block:.6rem;display:inline-block}
+.depois{margin-top:1.5rem}
+.resumo{background:var(--azul);color:#fff;padding-block:1.75rem}
+.resumo dl{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem 1.5rem}
+.resumo dt{font-stretch:80%;font-weight:800;font-size:1.6rem;line-height:1.1;color:var(--marca)}
+.resumo dd{margin:.25rem 0 0;font-size:.9375rem;line-height:1.4}
+.filme video{width:min(100%,20rem);height:auto;margin-inline:auto;display:block;background:var(--azul);border-radius:4px}
+.volta-fundo{background:#f4f7f9}
+.recebe{border:2px solid var(--azul);padding:1.5rem}.recebe h3+p{margin-top:.5rem}.recebe .lista{margin-bottom:1.5rem}
+.fixo{position:fixed;inset:auto 0 0;background:var(--marca);color:var(--azul);font-weight:700;text-align:center;padding:1rem;text-decoration:none;transform:translateY(110%);transition:transform .2s;z-index:5}
+#aviso:not([hidden]){position:fixed;inset:auto 0 0;z-index:9;background:var(--azul);color:#fff;padding:1rem 1.25rem;display:flex;flex-wrap:wrap;gap:.75rem 1rem;align-items:center;font-size:.9375rem}#aviso a{color:var(--marca)}#aviso button{font:700 1rem Archivo,Arial,sans-serif;padding:.65rem 1.2rem;border:2px solid #fff;background:none;color:#fff;border-radius:4px;cursor:pointer}
+.fixo.ver{transform:none}
+.volta{display:grid;margin-top:2rem;border-left:4px solid var(--azul)}
+.volta li{list-style:none;padding:.2rem 0 1.4rem 1.25rem;position:relative}
+.volta li::before{content:"";position:absolute;left:-10px;top:.6rem;width:16px;height:16px;border-radius:50%;background:var(--marca);border:3px solid var(--azul)}
+.volta strong{display:block;color:var(--azul);font-size:1.25rem}
+ul.volta{padding:0}
+.pontos{background:var(--azul);color:#fff}.pontos h2{color:#fff}
+.barra{display:grid;grid-template-columns:minmax(0,1fr) 5.5rem;gap:.15rem 1rem;margin-top:.95rem;align-items:end}
+.barra i{grid-column:1/-1;height:12px;background:#2b4c69;display:block}
+.barra i::before{content:"";display:block;height:100%;width:var(--w);background:var(--marca)}
+.barra span:nth-child(2){text-align:right;font-variant-numeric:tabular-nums}
+.pontos .nota{color:#c3d2dd;margin-top:1.5rem}
+.duas{display:grid;gap:2.5rem}
+.duas img{width:100%;height:auto;border:1px solid var(--linha);display:block}
+.folha{margin:0;min-width:0}.folha div{overflow-x:auto;border:1px solid var(--linha)}.folha img{border:0;min-width:42rem}.folha figcaption{font-size:.9375rem;color:var(--cinza);margin-top:.6rem}
+.duas>*{min-width:0}
+.lista{padding-left:1.15rem;display:grid;gap:.6rem;margin-top:1rem}
+table{width:100%;border-collapse:collapse;margin-top:1.5rem;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:.8rem .6rem .8rem 0;border-bottom:1px solid var(--linha);vertical-align:top}
+thead th{color:var(--azul)}
+.nao{background:var(--mesa)}
+.compra{border-top:10px solid var(--marca)}
+.preco{font-stretch:80%;font-weight:800;font-size:clamp(3.5rem,14vw,6rem);line-height:1;color:var(--azul);margin-block:.5rem 1.25rem}
+details{border-bottom:1px solid var(--linha);padding-block:1rem}
+summary{font-weight:700;color:var(--azul);cursor:pointer}
+details p{margin-top:.6rem}
+footer{background:var(--mesa);padding-block:2rem;font-size:.9375rem}
+footer p+p{margin-top:.5rem}
+@media(min-width:56rem){
+ .resumo dl{grid-template-columns:repeat(4,1fr)}.filme{align-items:center!important}.fixo{display:none}
+ .topo .dentro{grid-template-columns:1.05fr 1fr;align-items:center;gap:3.5rem}
+ .duas{grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+ .volta{grid-template-columns:repeat(4,1fr);border-left:0;border-top:4px solid var(--azul)}
+ .volta li{padding:1.4rem 1rem 0 0}.volta li::before{left:0;top:-10px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fixo{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<section class="topo"><div class="dentro">
+ <div>
+  <h1>Saiba o que estudar em cada dia até a prova da Receita</h1>
+  <p>Cronograma em PDF para Analista-Tributário, com os 120 temas do edital organizados dia a dia até 21 de março de 2027. É só a organização: a teoria e as questões você usa do material que já tem.</p>
+  <div class="acoes"><a class="botao pagar" href="#comprar">Quero o cronograma por R$ 19,90</a>
+  <a class="segundo" href="amostra-semana-1.pdf">Ver a semana 1 grátis</a></div>
+  <small id="faltam">Pagamento único, 7 dias de garantia.</small>
+ </div>
+ <div class="plano">
+  <header><h3>Semana 1 do plano de 11 semanas</h3></header>
+  <p class="toque">Toque em um dia para ver os temas e a revisão. As letras são a matéria: DT é Direito Tributário.</p>
+  <div class="dias" role="group" aria-label="Escolha o dia"></div>
+  <ul class="tarefas" aria-live="polite"></ul>
+  <p class="rev"></p>
+ </div>
+</div></section>
+
+<section class="resumo"><div class="dentro"><dl>
+ <div><dt>120 temas</dt><dd>todo o edital, em um checklist</dd></div>
+ <div><dt>2h45 por dia</dt><dd>em média, no plano de 11 semanas</dd></div>
+ <div><dt>3 revisões</dt><dd>de cada tema, já marcadas</dd></div>
+ <div><dt>2 planos</dt><dd>para quem começa em janeiro ou em fevereiro</dd></div>
+</dl></div></section>
+
+<section class="faixa"><div class="dentro duas filme">
+ <div><h2>Entenda o cronograma em meio minuto</h2>
+ <p>Você abre a semana, estuda os temas do dia e marca o quadrado. O que revisar também está escrito, com o tempo que leva.</p>
+ </div>
+ <video controls playsinline preload="none" poster="mulher-capa.jpg" width="1080" height="1920"><source src="anuncio-mulher-web.mp4" type="video/mp4"></video>
+</div></section>
+
+<section class="faixa volta-fundo"><div class="dentro">
+ <h2>Cada tema volta três vezes antes da prova</h2>
+ <p>Estudar uma vez e esquecer é o que faz perder tempo. No plano, cada tema tem um código, e o código reaparece no dia certo. Veja o caminho do DT01, conceito e espécies de tributo:</p>
+ <ul class="volta">
+  <li><strong>4 de janeiro</strong>Você estuda o tema em um bloco de 45 minutos.</li>
+  <li><strong>5 de janeiro</strong>Primeira revisão, 24 horas depois.</li>
+  <li><strong>11 de janeiro</strong>Segunda revisão, 7 dias depois.</li>
+  <li><strong>3 de fevereiro</strong>Terceira revisão, 30 dias depois.</li>
+ </ul>
+ <p class="nota">Reserve 5 minutos por código. Quando os 30 dias passariam da prova, a última revisão entra nas semanas finais.</p>
+</div></section>
+
+<section class="faixa pontos"><div class="dentro">
+ <h2>Quatro matérias valem 76% dos pontos</h2>
+ <p>O plano dá mais dias ao que pesa mais, sem abandonar as outras: o edital elimina quem zera uma disciplina ou acerta menos de 50% em um dos módulos.</p>
+ <div id="barras"></div>
+ <p class="nota">Total de 250 pontos: questões vezes o peso, mais 30 da discursiva em Direito Tributário e Previdenciário. Fonte: Edital nº 1/2026 RFB, de 18/12/2026. Confira o edital e as retificações no site da FGV.</p>
+</div></section>
+
+<section class="faixa"><div class="dentro duas">
+ <div>
+  <h2>O que vem nos arquivos</h2>
+  <ul class="lista">
+   <li>O que estudar de segunda a sábado, com a lei indicada para ler quando o tema pede</li>
+   <li>Domingo para fechar a semana, com questões misturadas e recuperação de atrasos</li>
+   <li>Temas para treinar a prova discursiva</li>
+   <li>2 datas de simulado no calendário, para você fazer com provas anteriores da FGV</li>
+   <li>Checklist com os 120 temas do edital</li>
+   <li>Caderno de erros para imprimir</li>
+  </ul>
+  <table>
+   <thead><tr><th>Plano</th><th>Começa em</th><th>Média por dia</th></tr></thead>
+   <tbody><tr><td>11 semanas</td><td>4 de janeiro</td><td>2h45</td></tr><tr><td>7 semanas</td><td>1º de fevereiro</td><td>3h30</td></tr></tbody>
+  </table>
+  <p class="nota">Os dois planos cobrem os 120 temas. Você recebe ambos e usa o que couber na sua data.</p>
+  <p class="depois"><a class="botao pagar" href="#comprar">Quero o cronograma por R$ 19,90</a></p>
+ </div>
+ <figure class="folha"><div tabindex="0" role="region" aria-label="Página do cronograma, role para o lado"><img src="semana1-perto.png" width="1240" height="1010" alt="Começo da semana 1 do cronograma: temas de segunda a quarta-feira, quadrados para marcar e revisões do dia"></div><figcaption>Página real do plano. No celular, arraste para o lado.</figcaption></figure>
+</div></section>
+
+<section class="faixa nao"><div class="dentro duas">
+ <div><h2>Vale a pena se você</h2><ul class="lista">
+  <li>já tem aula, livro ou PDF, mas se perde na ordem de estudar</li>
+  <li>trabalha e precisa saber exatamente o que cabe no dia</li>
+  <li>estuda, passa para o próximo tema e esquece o anterior</li>
+  <li>vai fazer a prova de Analista-Tributário em 21 de março</li></ul></div>
+ <div><h2>Não compre se você</h2><ul class="lista">
+  <li>procura teoria, videoaula ou questões: este material organiza o estudo e não ensina a matéria</li>
+  <li>espera um simulado pronto: as datas estão marcadas, mas você usa provas anteriores da FGV</li>
+  <li>vai fazer a prova de Auditor-Fiscal, que é outra</li></ul></div>
+</div></section>
+
+<section class="faixa compra" id="comprar"><div class="dentro duas">
+ <div>
+  <h2>Comece hoje sabendo o que estudar</h2>
+  <p class="preco">R$ 19,90</p>
+  <p>Pagamento único. Sem mensalidade. O pagamento é feito na Hotmart.</p>
+  <p class="depois"><a class="botao pagar" id="pagar" href="#comprar">Comprar por R$ 19,90</a></p>
+  <p class="nota vende"></p>
+  <p class="nota">Ainda na dúvida? <a href="amostra-semana-1.pdf">Veja a semana 1 grátis</a> antes de comprar.</p>
+ </div>
+ <div class="recebe">
+  <h3>Você recebe</h3>
+  <ul class="lista">
+   <li>Plano de 11 semanas em PDF, com 20 páginas</li>
+   <li>Plano de 7 semanas em PDF, com 16 páginas</li>
+   <li>Checklist do edital e caderno de erros em cada plano</li>
+   <li>Versão corrigida, sem pagar de novo, se uma retificação do edital mudar os temas até a prova</li>
+  </ul>
+  <h3>Garantia de 7 dias</h3>
+  <p>Comprou e não gostou? Peça o dinheiro de volta em até 7 dias. Não precisa explicar o motivo.</p>
+ </div>
+</div></section>
+
+<section class="faixa" style="padding-top:0"><div class="dentro">
+ <h2>Perguntas frequentes</h2>
+ <details><summary>E se eu começar depois de 4 de janeiro?</summary><p>Se faltarem mais de sete semanas, entre no dia de hoje do plano de 11 semanas e use os domingos para recuperar os temas de maior peso. A partir de 1º de fevereiro, o plano de 7 semanas cobre tudo.</p></details>
+ <details><summary>Como recebo o material?</summary><p>O pagamento e a entrega são feitos pela Hotmart. Depois que a compra é confirmada, você recebe por e-mail o acesso aos PDFs. Você pode usar no celular, no computador ou imprimir.</p></details>
+ <details><summary>Preciso ter outro material?</summary><p>Sim. O plano diz o tema, a lei e o dia. A teoria você estuda no curso, livro ou PDF que já usa. Na hora de pagar, você também pode acrescentar duas apostilas opcionais, de Direito Tributário e Previdenciário e de Legislação Tributária, por R$ 17,17 cada.</p></details>
+ <details><summary>E se eu atrasar?</summary><p>Siga o dia de hoje e use o domingo para recuperar. O arquivo explica o que repor primeiro e o que pode ser cortado.</p></details>
+ <details><summary>O material é da Receita ou da FGV?</summary><p>Não. É um material independente, montado a partir do edital publicado.</p></details>
+ <details><summary>Até quando posso me inscrever no concurso?</summary><p>Até 4 de fevereiro de 2027, às 16h, no site da FGV. A taxa pode ser paga até 5 de fevereiro. A inscrição não está incluída nesta compra.</p></details>
+</div></section>
+</main>
+<a class="fixo pagar" href="#comprar">Quero o cronograma por R$ 19,90</a>
+<div id="aviso" hidden><p>Podemos usar o Pixel da Meta para medir os anúncios? <a href="privacidade.html">Saiba mais</a></p><button value="nao">Recusar</button><button value="sim">Aceitar</button></div>
+<footer><div class="dentro">
+ <p>Material independente, sem vínculo com a Receita Federal ou com a FGV. Não garante aprovação. Apresentadora e voz do vídeo criadas por IA.</p>
+ <p class="vende"></p>
+ <p><a href="privacidade.html">Política de privacidade</a></p>
+</div></footer>
+<script>
+const semana=[
+["Seg","4",[["DT01","Tributo: conceito, espécies e classificação"],["CG01","Estrutura conceitual e características da informação"],["DA01","Princípios, poderes e ato administrativo"]],"Primeiro dia: ainda não há revisão."],
+["Ter","5",[["DT02","Competência tributária e tributos da União, Estados e Municípios"],["LT01","IR: princípios, renda, disponibilidade e acréscimo patrimonial"],["LA01","Jurisdição: território aduaneiro, locais e recintos alfandegados"]],"Revisar DT01, CG01 e DA01: 15 minutos."],
+["Qua","6",[["LP01","Interpretação e tipos de texto"],["RL01","Lógica proposicional e conjuntos"],["DC01","Teoria do Estado e da Constituição; eficácia das normas; poder constituinte"]],"Revisar DT02, LT01 e LA01: 15 minutos."],
+["Qui","7",[["DT03","Princípios constitucionais tributários"],["CG02","Patrimônio: ativo, passivo e patrimônio líquido"],["LI","Prática de Língua Inglesa: 15 a 20 questões da FGV"]],"Revisar LP01, RL01 e DC01: 15 minutos."],
+["Sex","8",[["LT02","IRPF: fato gerador, sujeição passiva e base de cálculo"],["LA02","Sujeitos do comércio exterior: administração, órgãos e intervenientes"],["DT","Prática de Direito Tributário: 15 a 20 questões da FGV"]],"Revisar DT03 e CG02: 10 minutos."],
+["Sáb","9",[["LA","Prática de Legislação Aduaneira: 15 a 20 questões da FGV"],["FD01","Conceitos, análise, visualização, governança e qualidade de dados"],["AD01","Fundamentos, funções da administração e planejamento"]],"Revisar LT02 e LA02: 10 minutos."],
+["Dom","10",[["","30 questões misturadas dos temas da semana"],["","Refazer o caderno de erros e recuperar atrasos"],["","Discursiva: lançamento, modalidades e hipóteses de alteração"]],"Revisar FD01 e AD01: 10 minutos."]];
+const $=s=>document.querySelector(s),dias=$(".dias");
+function abrir(n){const d=semana[n];[...dias.children].forEach((b,i)=>b.setAttribute("aria-pressed",i===n));
+ $(".tarefas").innerHTML=d[2].map(t=>`<li><label><input type="checkbox"><b>${t[0]}</b><span>${t[1]}</span></label></li>`).join("");$(".rev").textContent=d[3]}
+semana.forEach((d,i)=>{const b=document.createElement("button");b.type="button";b.innerHTML=d[0]+"<br>"+d[1];b.setAttribute("aria-label",d[0]+", "+d[1]+" de janeiro");b.onclick=()=>abrir(i);dias.append(b)});abrir(1);
+[["Direito Tributário e Previdenciário",70],["Legislação Tributária",44],["Legislação Aduaneira",44],["Contabilidade Geral",32],["As outras sete matérias, somadas",60]].forEach(([n,p])=>$("#barras").insertAdjacentHTML("beforeend",`<div class="barra"><span>${n}</span><span>${p} pontos</span><i style="--w:${p/70*100}%"></i></div>`));
+const botoes=document.querySelectorAll(".pagar");
+if(DADOS.checkout&&DADOS.vendedor&&DADOS.documento&&DADOS.suporte){const u=new URL(DADOS.checkout); // leva a origem do anúncio para a Hotmart
+ new URLSearchParams(location.search).forEach((v,k)=>{if(/^(utm_|src$|sck$|fbclid$|gclid$)/.test(k))u.searchParams.set(k,v)});
+ botoes.forEach(b=>{b.href=u;b.addEventListener("click",()=>window.fbq&&fbq("trackCustom","ClicouComprar"))})}
+else{$("#pagar").removeAttribute("href");$("#pagar").textContent="Vendas ainda não abertas"}
+const dia=864e5,hoje=new Date(),falta=Math.ceil((new Date(2027,2,21)-hoje)/dia);
+if(falta>1)$("#faltam").textContent=`Faltam ${falta} dias para a prova. Pagamento único, 7 dias de garantia.`;
+let topo=true,compra=false;const fx=()=>$(".fixo").classList.toggle("ver",!topo&&!compra);
+new IntersectionObserver(e=>{topo=e[0].isIntersecting;fx()}).observe($(".topo"));new IntersectionObserver(e=>{compra=e[0].isIntersecting;fx()}).observe($("#comprar"));
+document.querySelectorAll(".vende").forEach(e=>e.textContent=[DADOS.vendedor&&"Vendido por "+DADOS.vendedor+(DADOS.documento?", CPF "+DADOS.documento:""),DADOS.suporte&&"Suporte: "+DADOS.suporte].filter(Boolean).join(". "));
+if(DADOS.pixel){const ligar=()=>{!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");fbq("init",DADOS.pixel);fbq("track","PageView")};
+ let r=null;try{r=localStorage.getItem("medir")}catch(e){}
+ if(r==="sim")ligar();else if(r!=="nao"){const c=$("#aviso");c.hidden=false;c.querySelectorAll("button").forEach(b=>b.onclick=()=>{try{localStorage.setItem("medir",b.value)}catch(e){}c.hidden=true;if(b.value==="sim")ligar()})}}
+</script>
+</body></html>
